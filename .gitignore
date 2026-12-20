@@ -1,0 +1,9 @@
+node_modules/
+config.json
+replica.my.cnf
+.env
+*.err
+*.out
+*.log
+checkpoint.json
+tasks.txt
