@@ -199,11 +199,13 @@ function runStableFixes(originalText, options = { enableZhJp: false, enableEn: t
     const stats = { useDates: 0, jaBook: 0, df: 0, enDate: 0, zhDate: 0 };
 
     // 1. 死代码：{{use dmy/mdy dates}}
+    /*
     for (const dt of deadTemplateRanges) {
         edits.push({ start: dt.start, end: dt.end, replacement: '' });
         changeDetails.push(`${originalText.slice(dt.start, dt.end).trim()} -> [死代码移除]`);
         stats.useDates++;
     }
+        */
 
     // 2. Cite / Citation 内部参数
     for (const range of paramRanges) {
